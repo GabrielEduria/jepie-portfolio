@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9ff"/><stop offset="1" stop-color="#b9e0ff"/></linearGradient>
+    <pattern id="studs" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.2" fill="#fff" opacity=".22"/></pattern>
+  </defs>
+  <rect width="320" height="180" fill="url(#sky)"/>
+  <circle cx="270" cy="34" r="16" fill="#fff6c2"/>
+  <ellipse cx="60" cy="40" rx="30" ry="9" fill="#fff" opacity=".8"/>
+  <ellipse cx="180" cy="26" rx="24" ry="7" fill="#fff" opacity=".7"/>
+  <!-- lava -->
+  <rect y="150" width="320" height="30" fill="#ff5a1f"/>
+  <path d="M0 152 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="#ffb02e"/>
+  <!-- platforms -->
+  <g>
+    <rect x="12" y="122" width="56" height="18" rx="2" fill="#2ecc71"/><rect x="12" y="122" width="56" height="18" fill="url(#studs)"/><rect x="12" y="136" width="56" height="4" fill="#1e9e55"/>
+    <rect x="92" y="100" width="44" height="16" rx="2" fill="#ff4d6d"/><rect x="92" y="100" width="44" height="16" fill="url(#studs)"/><rect x="92" y="112" width="44" height="4" fill="#c9334f"/>
+    <rect x="160" y="80" width="40" height="16" rx="2" fill="#a66bff"/><rect x="160" y="80" width="40" height="16" fill="url(#studs)"/><rect x="160" y="92" width="40" height="4" fill="#7c45d6"/>
+    <rect x="226" y="98" width="40" height="16" rx="2" fill="#1f5fd6"/><rect x="226" y="98" width="40" height="16" fill="url(#studs)"/><rect x="226" y="110" width="40" height="4" fill="#163f8f"/>
+    <rect x="280" y="70" width="34" height="80" fill="#ffc531"/><rect x="280" y="70" width="34" height="80" fill="url(#studs)"/>
+    <rect x="294" y="40" width="3" height="30" fill="#333"/><path d="M297 40 l16 6 l-16 6z" fill="#2ecc71"/>
+  </g>
+  <!-- coins -->
+  <g stroke="#c9940d" stroke-width="2">
+    <circle cx="114" cy="84" r="8" fill="#ffd84a"/><circle cx="180" cy="62" r="8" fill="#ffd84a"/><circle cx="246" cy="80" r="8" fill="#ffd84a"/><circle cx="50" cy="104" r="8" fill="#ffd84a"/>
+  </g>
+  <g fill="#fff" opacity=".7"><rect x="111" y="79" width="2" height="9"/><rect x="177" y="57" width="2" height="9"/><rect x="243" y="75" width="2" height="9"/><rect x="47" y="99" width="2" height="9"/></g>
+  <!-- blocky player -->
+  <g transform="translate(26 88)">
+    <rect x="6" y="0" width="14" height="13" rx="2" fill="#ffd84a"/><rect x="9" y="5" width="2" height="3" fill="#222"/><rect x="15" y="5" width="2" height="3" fill="#222"/>
+    <rect x="4" y="14" width="18" height="14" fill="#1f5fd6"/><rect x="0" y="14" width="4" height="12" fill="#ffd84a"/><rect x="22" y="14" width="4" height="12" fill="#ffd84a"/>
+    <rect x="5" y="28" width="7" height="6" fill="#2b2f3a"/><rect x="14" y="28" width="7" height="6" fill="#2b2f3a"/>
+  </g>
+  <!-- coin counter -->
+  <rect x="10" y="10" width="78" height="24" rx="6" fill="#1c2230" opacity=".75"/>
+  <circle cx="24" cy="22" r="7" fill="#ffd84a" stroke="#c9940d" stroke-width="2"/>
+  <text x="36" y="27" font-family="Impact, sans-serif" font-size="15" fill="#fff">1,250</text>
+</svg>

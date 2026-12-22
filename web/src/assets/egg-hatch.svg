@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#7b4dff"/><stop offset="1" stop-color="#2a1260"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="egg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4d6"/><stop offset="1" stop-color="#ffcf6b"/></linearGradient>
+  </defs>
+  <rect width="320" height="180" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".8"><circle cx="30" cy="30" r="1.5"/><circle cx="80" cy="60" r="1"/><circle cx="260" cy="24" r="1.5"/><circle cx="290" cy="80" r="1"/><circle cx="50" cy="140" r="1"/><circle cx="230" cy="150" r="1.5"/></g>
+  <!-- rays -->
+  <g transform="translate(160 92)" fill="#ffe27a" opacity=".25">
+    <path d="M0 0 L-12 -90 L12 -90z"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(45)"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(90)"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(135)"/>
+    <path d="M0 0 L-12 -90 L12 -90z" transform="rotate(180)"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(225)"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(270)"/><path d="M0 0 L-12 -90 L12 -90z" transform="rotate(315)"/>
+  </g>
+  <circle cx="160" cy="92" r="70" fill="url(#glow)"/>
+  <!-- pedestal -->
+  <rect x="116" y="138" width="88" height="14" rx="3" fill="#ffc531"/><rect x="108" y="150" width="104" height="12" rx="3" fill="#c9940d"/>
+  <!-- egg with crack -->
+  <path d="M160 46 C186 46 198 92 198 110 C198 132 181 142 160 142 C139 142 122 132 122 110 C122 92 134 46 160 46z" fill="url(#egg)" stroke="#c9940d" stroke-width="3"/>
+  <g fill="#ff7ab6"><circle cx="146" cy="80" r="6"/><circle cx="176" cy="104" r="7"/><circle cx="142" cy="120" r="5"/></g>
+  <path d="M126 96 l10 -8 l8 10 l10 -10 l8 9 l10 -9 l8 10 l10 -8" fill="none" stroke="#6b3d00" stroke-width="3" stroke-linejoin="round"/>
+  <!-- sparkles -->
+  <g fill="#fff"><path d="M90 60 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/><path d="M232 54 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/><path d="M240 122 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2z"/></g>
+  <!-- rarity tag -->
+  <rect x="10" y="10" width="92" height="24" rx="6" fill="#1c2230" opacity=".75"/>
+  <text x="20" y="27" font-family="Impact, sans-serif" font-size="14" fill="#ffd84a">LEGENDARY</text>
+  <rect x="220" y="10" width="90" height="24" rx="6" fill="#2ecc71"/>
+  <text x="232" y="27" font-family="Impact, sans-serif" font-size="14" fill="#fff">HATCH x3</text>
+</svg>
